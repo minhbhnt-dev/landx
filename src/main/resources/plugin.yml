@@ -1,0 +1,18 @@
+name: LandsX
+version: 2.0.0
+main: me.landsx.LandsX
+api-version: '26.3'
+description: Land claim plugin dựa trên chunk, phong cách Lands
+softdepend: [Vault, PlaceholderAPI]
+commands:
+  land:
+    description: Mở menu land
+    aliases: [lands, ld]
+    usage: /land help
+permissions:
+  landsx.admin:
+    description: Quản lý mọi land, reload
+    default: op
+  landsx.bypass:
+    description: Bỏ qua bảo vệ, giá tiền và giới hạn
+    default: op

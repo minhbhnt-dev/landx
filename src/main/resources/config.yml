@@ -1,0 +1,31 @@
+# ===== LandsX =====
+max-lands-per-player: 3
+max-chunks-per-land: 50
+max-warps-per-land: 5
+# Chunk mới phải sát chunk đã có của land
+require-adjacent: true
+disabled-worlds:
+  - world_nether
+  - world_the_end
+# Số giây đứng yên trước khi teleport (0 = tức thì)
+teleport-delay: 3
+
+economy:
+  create-price: 1000
+  # Số chunk đầu tiên của mỗi land miễn phí (tính cả chunk lúc tạo)
+  free-chunks: 1
+  # Giá chunk đầu tiên phải trả, mỗi chunk sau cộng thêm "increase"
+  chunk-base-price: 500
+  chunk-price-increase: 100
+  # % tiền hoàn lại khi unclaim chunk
+  unclaim-refund-percent: 50
+
+# Giá trị mặc định của Land Settings khi tạo land mới
+flags-default:
+  PVP: false
+  MONSTER_SPAWN: false
+  ANIMAL_SPAWN: true
+  EXPLOSION: false
+  FIRE_SPREAD: false
+  MOB_GRIEF: false
+  VISITOR_INTERACT: false
