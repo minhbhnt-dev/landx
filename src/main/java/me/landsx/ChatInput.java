@@ -23,7 +23,7 @@ public class ChatInput implements Listener {
     public ChatInput(LandsX plugin) { this.plugin = plugin; }
 
     public void ask(Player p, String prompt, Consumer<String> callback) {
-        Bukkit.getScheduler().runTask(plugin, p::closeInventory);
+        Bukkit.getScheduler().runTask(plugin, () -> p.closeInventory());
         Msg.send(p, prompt + " &8(gõ &ccancel&8 để hủy)");
         pending.put(p.getUniqueId(), callback);
     }
